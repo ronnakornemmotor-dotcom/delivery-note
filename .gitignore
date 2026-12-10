@@ -1,0 +1,14 @@
+# ไฟล์ต้นฉบับและ Code.gs ฉบับจริง (มีข้อมูลบริษัท/ลูกค้า) — ห้ามขึ้น repo สาธารณะ
+_original/
+_private/
+
+# ระบบ/เครื่องมือ
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.claude/
+node_modules/
+*.log
+.env
+.env.*
